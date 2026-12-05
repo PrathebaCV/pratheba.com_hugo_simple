@@ -47,7 +47,7 @@ tags:
 
   <p>If this was the result of my prayer, then I wanted <em>him</em> to look at me.</p>
 
-  <p class="chant">Look straight into my eyes and smile.</p>
+  <p>Look straight into my eyes and smile.</p>
 
   <p>I began to chant it again. Is my heart's voice that loud? Is there any meaning behind this look?</p>
 
