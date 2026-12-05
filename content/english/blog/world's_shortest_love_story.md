@@ -4,9 +4,6 @@ date: '2026-12-05 12:28:00'
 tags:
 - pratheba-short-stories
 ---
-
-{{< image src="" caption="" alt="World's shortest love story" height="" width="" position="center" command="fill" option="q100" class="img-fluid" title="A short story"  webp="true"  >}}
-
   <p>Our big village, and the lane where we lived, had adorned themselves for one particular occasion. People held our dad, the village chief, in high regard.</p>
 
   <p>In our community, marrying the chief's eldest daughter was a matter of prestige, and our father was hosting an event to choose a suitable groom for my eldest sister.</p>
@@ -63,3 +60,4 @@ tags:
 
   <p>Oh... they told me his name was <strong>Lakshman.</strong></p>
 
+  <p>And I am <strong> Urmila!!</strong></p>
