@@ -3,7 +3,6 @@ layout: post
 title: World's shortest love story
 date: '2026-12-04 12:28:00'
 tags:
-- pratheba-short-stories
 ---
   <p>Our big village, and the lane where we lived, had adorned themselves for one particular occasion. People held our dad, the village chief, in high regard.</p>
 
