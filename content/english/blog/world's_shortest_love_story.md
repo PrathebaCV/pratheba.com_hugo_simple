@@ -1,7 +1,7 @@
 ---
 layout: post
 title: World's shortest love story
-date: '2026-12-05 12:28:00'
+date: '2026-12-04 12:28:00'
 tags:
 - pratheba-short-stories
 ---
